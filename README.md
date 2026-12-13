@@ -2,15 +2,10 @@
 
 ## 🕹️ Projetos não comerciais
 
-### ⚔️ League of Legends
+### ⚔️ [league-of-legends](https://github.com/PHnsilva/league-of-legends) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/league-of-legends)
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/league-of-legends)
+Projeto não comercial de League of Legends; a versão atual consulta campeões pela Data Dragon.
 
-Projeto não comercial relacionado a League of Legends; a versão atual consulta dados de campeões pela Data Dragon.
+### 🔴 [pokedex](https://github.com/PHnsilva/pokedex) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/pokedex)
 
-### 🔴 Pokédex
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/PHnsilva/pokedex)
-
-Projeto não comercial relacionado a Pokémon; a versão atual consulta dados pela PokéAPI e apresenta uma Pokédex em Flutter.
-
+Projeto não comercial de Pokémon; a versão atual é uma Pokédex Flutter com dados da PokéAPI.
